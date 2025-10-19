@@ -2,7 +2,7 @@
 
 Deep learning project for high-dimensional plant disease image classification using Convolutional Neural Networks (CNNs).
 
-## 👥 Collaborator
+## 👥 Collaborators
 **Kyle Compare & Miao Wang**
 
 ## 🌿 Overview
